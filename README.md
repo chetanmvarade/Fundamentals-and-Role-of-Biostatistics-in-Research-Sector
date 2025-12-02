@@ -1,14 +1,3 @@
-Below is a **complete, clear, well-structured explanation** of your entire project **“Fundamentals and Role of Biostatistics in Research Sector.”**
-This is written in a **professional academic style**, perfect for:
-
-✔ GitHub
-✔ Project report
-✔ Viva presentation
-✔ CV portfolio
-✔ Research submission
-
----
-
 # 📘 **Fundamentals and Role of Biostatistics in Research Sector**
 
 ## ⭐ **1. Introduction**
